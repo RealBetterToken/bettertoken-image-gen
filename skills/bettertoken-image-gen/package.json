@@ -1,0 +1,7 @@
+{
+  "name": "bettertoken-image-gen",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "dependencies": { "@napi-rs/keyring": "2.1.2" }
+}

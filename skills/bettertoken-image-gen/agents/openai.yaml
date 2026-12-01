@@ -1,0 +1,3 @@
+interface:
+  display_name: "BetterToken Image Gen"
+  short_description: "Generate and edit images with the BetterToken API"
